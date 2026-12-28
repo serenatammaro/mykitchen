@@ -9,7 +9,11 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.zaryalab.mykitchen"
+      "bundleIdentifier": "com.zaryalab.mykitchen",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {}
     },
     "android": {
       "package": "com.zaryalab.mykitchen",
@@ -19,7 +23,10 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -43,6 +50,17 @@
     ],
     "experiments": {
       "typedRoutes": false
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "e4acd920-8979-4553-b70d-5272e631f2cd"
+      }
+    },
+    "owner": "s.tammaro"
   }
 }
